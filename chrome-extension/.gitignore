@@ -1,0 +1,48 @@
+# =========================
+# Environment & secrets
+# =========================
+.env
+*.env
+config.local.js
+
+# =========================
+# Build / bundle outputs
+# =========================
+dist/
+build/
+bundle/
+*.zip
+
+# =========================
+# Node / package files (if you add tooling later)
+# =========================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# =========================
+# Editor / IDE
+# =========================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# =========================
+# OS files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Chrome extension artifacts
+# =========================
+*.crx
+*.pem
+
+# =========================
+# Temporary files
+# =========================
+tmp/
+temp/

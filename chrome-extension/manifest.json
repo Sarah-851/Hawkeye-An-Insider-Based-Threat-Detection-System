@@ -1,0 +1,9 @@
+{
+  "manifest_version": 3,
+  "name": "HawkEye Download Monitor",
+  "version": "1.0.0",
+  "permissions": ["downloads"],
+  "background": {
+    "service_worker": "background.js"
+  }
+}
